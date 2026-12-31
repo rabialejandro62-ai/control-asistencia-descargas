@@ -26,7 +26,7 @@ Manifiesto de actualizaciones:
 3. Si el sistema lo pide, permite **Instalar apps desconocidas** para la app con la que estás abriendo el APK o para Control de Asistencia.
 4. Instala encima de la versión anterior: las actualizaciones conservan los datos locales y no hace falta desinstalar.
 
-Si ya tienes instalada una versión 1.0.3 o superior, la propia app comprueba al abrirse si hay una versión nueva y muestra un aviso para actualizar automáticamente.
+Si ya tienes instalada la versión 1.0.4 o superior, la propia app comprueba al abrirse si hay una versión nueva y muestra un aviso para actualizar automáticamente. Las versiones 1.0.2 y 1.0.3 no incluyen el actualizador: hay que instalar la 1.0.4 (o la última publicada) una vez de forma manual.
 
 ### Windows
 
